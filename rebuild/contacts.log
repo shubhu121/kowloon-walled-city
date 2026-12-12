@@ -1,0 +1,78 @@
+836 Chau Skin -1.825 +3.225 +0.910 -1.592 +3.665 +0.971 Counter({'Chau · Skin': 78, 'Chau · Clothes': 3})
+836 Chau counter rag 櫃台 • counter frame hits 32 from -1.805 +3.246 +0.909 to -1.596 +3.414 +0.916
+836 Chau counter rag -1.831 +3.154 +0.909 -1.537 +3.445 +0.943 Counter({'Chau · counter rag': 43, 'Chau · Skin': 37, 'Air': 1})
+868 Chau Skin -1.825 +3.180 +0.910 -1.563 +3.665 +0.972 Counter({'Chau · Skin': 76, 'Air': 3, 'Chau · Clothes': 2})
+868 Chau counter rag 櫃台 • counter frame hits 32 from -1.772 +3.193 +0.909 to -1.566 +3.345 +0.916
+868 Chau counter rag -1.797 +3.105 +0.909 -1.515 +3.380 +0.943 Counter({'Chau · counter rag': 51, 'Chau · Skin': 30})
+889 Chau Skin -1.825 +3.200 +0.910 -1.547 +3.665 +0.971 Counter({'offscreen': 64, 'Chau · Skin': 16, 'Chau · Clothes': 1})
+889 Chau counter rag 櫃台 • counter frame hits 32 from -1.754 +3.209 +0.909 to -1.549 +3.351 +0.916
+889 Chau counter rag -1.779 +3.124 +0.909 -1.505 +3.389 +0.943 Counter({'offscreen': 81})
+988 Wai Skin +1.664 +7.897 +0.937 +1.825 +8.322 +1.126 Counter({'Wai · Skin': 74, 'Air': 4, 'Wai · broth bowl': 3})
+988 Wai broth bowl +1.555 +7.980 +0.909 +1.811 +8.236 +1.006 Counter({'Wai · broth bowl': 68, 'Wai · Skin': 5, 'Air': 3, 'Wai · stirring paddle': 3, '櫃台 • counter frame.001': 1})
+988 Wai stirring paddle +1.665 +8.107 +0.939 +1.725 +8.245 +1.158 Counter({'Wai · stirring paddle': 48, 'Wai · broth bowl': 30, 'Wai · Skin': 6, 'Air': 1})
+1002 Wai Skin +1.665 +7.897 +0.937 +1.825 +8.326 +1.126 Counter({'Wai · Skin': 74, 'Wai · broth bowl': 3, 'Air': 3, 'Wai · stirring paddle': 1})
+1002 Wai broth bowl +1.555 +7.980 +0.909 +1.811 +8.236 +1.006 Counter({'Wai · broth bowl': 70, 'Wai · Skin': 4, 'Wai · stirring paddle': 3, 'Air': 2, '櫃台 • counter frame.001': 1})
+1002 Wai stirring paddle +1.660 +8.107 +0.937 +1.714 +8.244 +1.157 Counter({'Wai · stirring paddle': 45, 'Wai · broth bowl': 32, 'Wai · Skin': 6, 'Air': 2})
+1014 Wai Skin +1.665 +7.896 +0.938 +1.825 +8.322 +1.126 Counter({'Wai · Skin': 74, 'Wai · broth bowl': 4, 'Air': 2, 'Wai · stirring paddle': 1})
+1014 Wai broth bowl +1.555 +7.980 +0.909 +1.811 +8.236 +1.006 Counter({'Wai · broth bowl': 73, 'Air': 4, '櫃台 • counter frame.001': 1, 'Wai · Skin': 1, 'Wai · stirring paddle': 1})
+1014 Wai stirring paddle +1.657 +8.105 +0.936 +1.713 +8.239 +1.158 Counter({'Wai · stirring paddle': 42, 'Wai · broth bowl': 32, 'Wai · Skin': 6, 'Air': 5})
+1105 Yan Skin -1.824 +11.645 +1.097 -1.690 +11.749 +1.126 Counter({'Yan · Skin': 74, 'Air': 6, 'Yan · choi sum': 2})
+1105 Yan woven tray -1.807 +11.622 +0.909 -1.484 +11.946 +0.986 Counter({'Yan · woven tray': 66, 'Yan · greens': 15})
+1105 Yan greens -1.764 +11.640 +0.963 -1.561 +11.931 +1.046 Counter({'Yan · greens': 76, 'Air': 4, 'Yan · woven tray': 1})
+1105 Yan choi sum -1.731 +11.678 +1.118 -1.665 +11.892 +1.216 Counter({'Yan · choi sum': 57, 'Yan · Skin': 24, 'Air': 2})
+1133 Yan Skin -1.825 +11.602 +0.987 -1.612 +12.038 +1.126 Counter({'Yan · Skin': 57, 'Yan · greens': 19, 'Yan · choi sum': 4, 'Air': 1})
+1133 Yan woven tray -1.807 +11.622 +0.909 -1.484 +11.946 +0.986 Counter({'Yan · woven tray': 61, 'Yan · greens': 14, 'Yan · Skin': 3, 'Air': 2, 'Yan · choi sum': 1})
+1133 Yan greens -1.764 +11.640 +0.963 -1.561 +11.931 +1.046 Counter({'Yan · greens': 51, 'Yan · choi sum': 14, 'Yan · Skin': 13, 'Air': 3})
+1133 Yan choi sum -1.677 +11.674 +1.000 -1.604 +11.897 +1.064 Counter({'Yan · choi sum': 65, 'Yan · greens': 10, 'Yan · Skin': 5, 'Air': 3})
+1152 Yan Skin -1.825 +11.602 +0.984 -1.614 +12.018 +1.122 Counter({'offscreen': 81})
+1152 Yan woven tray -1.807 +11.622 +0.909 -1.484 +11.946 +0.986 Counter({'offscreen': 81})
+1152 Yan greens -1.764 +11.640 +0.963 -1.561 +11.931 +1.046 Counter({'offscreen': 81})
+1152 Yan choi sum -1.669 +11.671 +0.998 -1.599 +11.894 +1.063 Counter({'offscreen': 83})
+1110 Skin -0.176 +10.606 +1.573 +0.574 +10.940 +0.792 min 0.8218 real lens 0.8604 leftmost 0.445
+1110 Clothes -0.176 +10.606 +1.573 +0.573 +11.020 +0.534 min 0.8564 real lens 0.9323 leftmost 0.554
+1111 Skin -0.181 +10.644 +1.570 +0.574 +10.942 +0.793 min 0.8116 real lens 0.8429 leftmost 0.443
+1111 Clothes -0.181 +10.644 +1.570 +0.573 +11.020 +0.534 min 0.8423 real lens 0.9171 leftmost 0.554
+1112 Skin -0.185 +10.684 +1.568 +0.571 +10.950 +0.830 min 0.8012 real lens 0.8239 leftmost 0.44
+1112 Clothes -0.185 +10.684 +1.568 +0.572 +11.020 +0.534 min 0.8284 real lens 0.9015 leftmost 0.553
+1113 Skin -0.188 +10.725 +1.567 +0.569 +10.954 +0.808 min 0.791 real lens 0.8047 leftmost 0.437
+1113 Clothes -0.188 +10.725 +1.567 +0.566 +11.032 +0.533 min 0.8139 real lens 0.8861 leftmost 0.552
+1114 Skin -0.189 +10.767 +1.566 +0.569 +10.956 +0.809 min 0.7808 real lens 0.7853 leftmost 0.434
+1114 Clothes -0.189 +10.767 +1.566 +0.566 +11.031 +0.533 min 0.7994 real lens 0.8705 leftmost 0.55
+1115 Skin -0.188 +10.810 +1.567 +0.529 +11.082 +1.536 min 0.7665 real lens 0.7672 leftmost 0.43
+1115 Clothes -0.188 +10.810 +1.567 +0.565 +11.031 +0.533 min 0.7851 real lens 0.8551 leftmost 0.55
+1116 Skin -0.187 +10.855 +1.569 +0.519 +11.103 +1.609 min 0.7479 real lens 0.7488 leftmost 0.426
+1116 Clothes -0.187 +10.855 +1.569 +0.562 +11.043 +0.531 min 0.7714 real lens 0.8406 leftmost 0.549
+1117 Skin -0.184 +10.901 +1.572 +0.422 +11.286 +0.975 min 0.7186 real lens 0.7303 leftmost 0.422
+1117 Clothes -0.184 +10.901 +1.572 +0.561 +11.043 +0.531 min 0.7585 real lens 0.8272 leftmost 0.548
+1118 Skin -0.181 +10.947 +1.576 +0.418 +11.282 +0.979 min 0.6861 real lens 0.7163 leftmost 0.418
+1118 Clothes -0.181 +10.947 +1.576 +0.560 +11.042 +0.531 min 0.7476 real lens 0.8161 leftmost 0.548
+1119 Skin -0.178 +10.994 +1.580 +0.414 +11.277 +0.982 min 0.6559 real lens 0.7047 leftmost 0.414
+1119 Clothes -0.178 +10.994 +1.580 +0.559 +11.053 +0.529 min 0.7391 real lens 0.8058 leftmost 0.548
+1120 Skin -0.175 +11.042 +1.584 +0.410 +11.272 +0.987 min 0.6288 real lens 0.6959 leftmost 0.41
+1120 Clothes -0.175 +11.042 +1.584 +0.558 +11.053 +0.529 min 0.7333 real lens 0.796 leftmost 0.548
+sole +0.519 +11.050 +0.001 ('Street section  •  asphalt and concrete', array([ 0.51916685, 11.04973317, -0.03      ]), 546)
+1121 Skin -0.173 +11.089 +1.586 +0.407 +11.267 +0.989 min 0.6062 real lens 0.6907 leftmost 0.407
+1121 Clothes -0.173 +11.089 +1.586 +0.551 +11.155 +1.182 min 0.7266 real lens 0.7881 leftmost 0.548
+1122 Skin -0.171 +11.135 +1.585 +0.403 +11.263 +0.991 min 0.588 real lens 0.6891 leftmost 0.403
+1122 Clothes -0.171 +11.135 +1.585 +0.549 +11.179 +1.191 min 0.721 real lens 0.7821 leftmost 0.548
+1123 Skin -0.169 +11.181 +1.583 +0.400 +11.259 +0.993 min 0.5745 real lens 0.6909 leftmost 0.4
+1123 Clothes -0.169 +11.181 +1.583 +0.549 +11.186 +1.192 min 0.7179 real lens 0.7779 leftmost 0.548
+1124 Skin -0.168 +11.227 +1.579 +0.398 +11.257 +0.994 min 0.5672 real lens 0.6957 leftmost 0.398
+1124 Clothes -0.168 +11.227 +1.579 +0.548 +11.219 +1.267 min 0.7168 real lens 0.7721 leftmost 0.548
+1125 Skin -0.168 +11.271 +1.574 +0.396 +11.254 +0.995 min 0.5645 real lens 0.7032 leftmost 0.396
+1125 Clothes -0.168 +11.271 +1.574 +0.549 +11.220 +1.266 min 0.7184 real lens 0.7681 leftmost 0.549
+1126 Skin -0.168 +11.315 +1.570 +0.394 +11.252 +0.996 min 0.566 real lens 0.7133 leftmost 0.394
+1126 Clothes -0.168 +11.315 +1.570 +0.550 +11.228 +1.266 min 0.7229 real lens 0.767 leftmost 0.549
+1127 Skin -0.169 +11.357 +1.567 +0.397 +11.268 +1.000 min 0.5726 real lens 0.7251 leftmost 0.394
+1127 Clothes -0.169 +11.357 +1.567 +0.550 +11.229 +1.266 min 0.7299 real lens 0.7689 leftmost 0.549
+1128 Skin -0.170 +11.399 +1.567 +0.397 +11.268 +0.998 min 0.5812 real lens 0.7389 leftmost 0.394
+1128 Clothes -0.170 +11.399 +1.567 +0.551 +11.238 +1.266 min 0.7389 real lens 0.7736 leftmost 0.549
+1129 Skin -0.171 +11.439 +1.569 +0.398 +11.273 +0.998 min 0.5926 real lens 0.7544 leftmost 0.394
+1129 Clothes -0.171 +11.439 +1.569 +0.552 +11.239 +1.266 min 0.7501 real lens 0.7813 leftmost 0.549
+1130 Skin -0.173 +11.478 +1.573 +0.399 +11.275 +0.998 min 0.6065 real lens 0.771 leftmost 0.394
+1130 Clothes -0.173 +11.478 +1.573 +0.572 +11.326 +1.344 min 0.7606 real lens 0.7916 leftmost 0.549
+1131 Skin -0.175 +11.516 +1.578 +0.399 +11.277 +0.998 min 0.6222 real lens 0.7888 leftmost 0.395
+1131 Clothes -0.175 +11.516 +1.578 +0.574 +11.329 +1.349 min 0.7718 real lens 0.8036 leftmost 0.549
+1132 Skin -0.178 +11.552 +1.582 +0.407 +11.295 +1.004 min 0.6391 real lens 0.8074 leftmost 0.395
+1132 Clothes -0.178 +11.552 +1.582 +0.578 +11.342 +1.335 min 0.7843 real lens 0.8168 leftmost 0.549
+Read blend: "/home/user/.capy/work/rebuild/delivery/kowloon-south-walk.blend"

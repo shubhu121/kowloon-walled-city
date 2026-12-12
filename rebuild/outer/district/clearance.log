@@ -1,0 +1,6 @@
+Saved mesh: cores 317 vertical probes (count, minimum headroom m) [('turns', 11025, 2.4305), ('treads', 58800, 2.0975), ('floor landings', 7350, 2.4505)] failures 0 []
+Soffit faces 33278 wrong-facing 0 unpaired concrete edges 0
+Reserved area intersecting faces above grade {}
+Supplementary roof flights: treads and top landings clear ['K293', 'K322']
+Walkable upper links tested: {0.255: 137, 0.3: 137} unreachable {}
+Read blend: "/home/user/.capy/work/job/world/district.blend"

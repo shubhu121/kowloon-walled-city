@@ -1,0 +1,26 @@
+start 0 wall 0.004
+start 120 wall 5.0
+start 240 wall 10.0
+start 360 wall 15.0
+start 480 wall 20.0
+start 600 wall 25.0
+start 720 wall 30.0
+start 840 wall 35.0
+start 960 wall 40.0
+start 1080 wall 45.0
+start 1200 wall 50.0
+start 1320 wall 55.0
+elapsed 59.98076424200008 max clock delay 0.017873073666727635 hitch frames 0 duplicates 0
+strongest transitions [1032 1036 1034 1033 1031 1035 1038 1037 1029 1030  907  906]
+1 gray [34.  56.7 64.4] mean flow, p90, max delta, resid [ 2.159  3.406 14.116  4.121]
+2 gray [43.5 49.3 61.3] mean flow, p90, max delta, resid [0.946 1.897 8.885 3.541]
+3 gray [48.6 64.8 88.5] mean flow, p90, max delta, resid [ 1.554  3.403 20.52   6.766]
+4 gray [65.  76.9 90.6] mean flow, p90, max delta, resid [0.703 1.263 8.827 4.447]
+5 gray [ 83.4  92.8 121.9] mean flow, p90, max delta, resid [ 1.613  4.278 17.759  6.   ]
+6 gray [ 91.1 102.7 136.1] mean flow, p90, max delta, resid [0.55  0.771 7.532 3.519]
+7 gray [ 87.6 113.5 140.4] mean flow, p90, max delta, resid [ 2.209  4.261 20.127  6.229]
+8 gray [ 63.3  95.  135.8] mean flow, p90, max delta, resid [ 4.894  7.936 24.524  7.766]
+9 gray [105.7 128.4 139.8] mean flow, p90, max delta, resid [ 5.253  9.509 26.9    9.475]
+10 gray [ 41.6 106.9 139. ] mean flow, p90, max delta, resid [ 3.668  6.781 22.936  7.087]
+11 gray [57.9 68.8 80.4] mean flow, p90, max delta, resid [0.396 0.626 7.425 3.34 ]
+12 gray [54.6 62.  71. ] mean flow, p90, max delta, resid [ 1.632  2.404 14.81   4.526]

@@ -1,0 +1,32 @@
+KOWLOON WALLED CITY    九龍城寨
+South approach • working reconstruction, not a finished documentary
+
+Open this scene in Blender 4.3. Everything here is in one world in metres. Press
+Numpad 0 to switch between the operator and navigation. Use solid mode for
+walking, F12 or Cycles Rendered to inspect a marked moment, and the Outliner
+to find an individual stair, district tenement or business. The only production
+camera has a fixed 22.5 mm lens. No cuts, hidden projection environments, or
+image impostors are used for people or the path. The settings for full-sized
+test frames are demanding; the timeline is not intended for real-time Cycles.
+
+The operator starts on the wash roof of a shorter building and walks down
+three flights of sixteen steps, across the landings past two flats, along a
+covered services lane, between four open workplaces and into the outer
+yamen court. North is +Y. The lower roof avoids having to compress a
+high-rise descent into a minute. See the custom properties on the context
+buildings for inferred storey count and footprint. The site is a study of
+circulation and architectural types, not a transcription of every parcel.
+The two fitted dwellings are not repeated as wallpaper in other buildings.
+Most of the surrounding lots are unfinished inside. Some adjoining surfaces
+have construction overlaps; local details and heights away from the traced
+lanes remain uncertain. The adults perform limited authored work gestures.
+They do not simulate a moving street crowd. Do not treat this file as a
+survey, a photorealism pass, or archival footage.
+
+Documentation: Suenn Ho, 1991 annotated route map (M+, CA17/2/1) and
+20 November walking footage; Girard and Lambot, City of Darkness, especially
+prints 5, 6, 8, 11–15; Japanese cross-section and shared stair studies.
+Surface maps: Poly Haven, CC0. The five fictional adult residents use modified
+MakeHuman system assets (CC0), Data Collection AB, Joel Palmius, Jonas Hauquier.
+The characters, shops, names, contents, geometry and exact itinerary are
+interpretations. References and outstanding review items are in the audit.
