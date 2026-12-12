@@ -1,0 +1,16 @@
+Garment Washing • pants base 5384 distinct 1451 evaluated 10768 ['Cotton']
+Camera timing fps 24.0 remap 100 100
+Animated materials 0
+Geometry [('Separate feeds, cables, hangers and downpipes', 85648, ['Cable']), ('Potted cuttings by the hall', 7732, ['Olive', 'Bottle', 'Lichen', 'Fern']), ('Roof • potable water and antenna supports', 26820, ['Bottle', 'Lichen', 'Olive', 'Fern', 'Cable']), ('Washing line and ties', 1712, []), ('Washing line and ties.001', 1680, []), ('Washing line and ties.002', 1648, []), ('Courtyard life  •  banyans', 29808, [])]
+flat [('Flat_A', []), ('Flat_B', []), ('KWC_Grocery', []), ('KWC_Noodles', []), ('KWC_Produce', []), ('KWC_Radio', [])]
+Lam 1 53 ranges cm (root feet wrists head camera) [9.14600e-01 1.00000e-04 1.00000e-04 1.66051e+01 1.65785e+01 3.13940e+00
+ 2.40121e+02]
+cloth range mm [ 1.84122627  8.79180431 30.09901568 42.29882207 51.43472925]
+Chau 801 890 ranges cm (root feet wrists head camera) [1.385300e+00 1.000000e-04 2.000000e-04 1.694870e+01 1.490000e-02
+ 5.605300e+00 2.994493e+02]
+Ming 942 1110 ranges cm (root feet wrists head camera) [2.42940e+00 3.00000e-04 1.00000e-04 2.46635e+01 1.06971e+01 5.87900e+00
+ 5.00867e+02]
+Yan 1107 1143 ranges cm (root feet wrists head camera) [8.048000e-01 1.000000e-04 1.000000e-04 1.118930e+01 1.413090e+01
+ 4.312900e+00 1.449373e+02]
+Wai 965 1041 ranges cm (root feet wrists head camera) [1.996100e+00 1.000000e-04 1.000000e-04 1.532660e+01 6.160000e-02
+ 5.415700e+00 1.996699e+02]

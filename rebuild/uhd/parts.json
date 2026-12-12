@@ -1,0 +1,79 @@
+[
+  {
+    "path": "video/0001-0459.mp4",
+    "first": 1,
+    "last": 459,
+    "frames": 459,
+    "sha256": "7418ea298d09569796ff0d11abafeeaa17ea68b8a471152d7c36820044ecd333"
+  },
+  {
+    "path": "incoming/worker18/0460-0495.mp4",
+    "first": 460,
+    "last": 495,
+    "frames": 36,
+    "sha256": "4c5a067be9dab7b97e773f11a80f0ba6ba954b46305115af6212e4a3c215b08c"
+  },
+  {
+    "path": "video/0496-0519.mp4",
+    "first": 496,
+    "last": 519,
+    "frames": 24,
+    "sha256": "430c6bfa68f1c6c6ec1029ef343396378d0307232afe7d81447bac0e9494cd03"
+  },
+  {
+    "path": "incoming/worker16/0520-0559.mp4",
+    "first": 520,
+    "last": 559,
+    "frames": 40,
+    "sha256": "19899ad20744defd02d6b00dc553114727a7446724dddebaad060bc972f75754"
+  },
+  {
+    "path": "video/0560-0640.mp4",
+    "first": 560,
+    "last": 640,
+    "frames": 81,
+    "sha256": "8fd97b5b9f6889f0b8c6ffd58cdd6afe9a0dc9b77a09e4ae12d5e6861321e0c7"
+  },
+  {
+    "path": "incoming/worker1/0641-0800.mp4",
+    "first": 641,
+    "last": 800,
+    "frames": 160,
+    "sha256": "f19bd77865f24f90fa5e15eae52819859b95d3c89e97f337cfe641ccb4e69ec8"
+  },
+  {
+    "path": "incoming/worker14/0801-0960.mp4",
+    "first": 801,
+    "last": 960,
+    "frames": 160,
+    "sha256": "7659d246497c35bc7acca07c6453abca1466ad89998ecb25da4437a63451f125"
+  },
+  {
+    "path": "incoming/worker15/0961-1120.mp4",
+    "first": 961,
+    "last": 1120,
+    "frames": 160,
+    "sha256": "7b8ec5357789e524ee8abec915f0f5b94ea936cd005f2c80deb021d616d61691"
+  },
+  {
+    "path": "incoming/worker16/1121-1280.mp4",
+    "first": 1121,
+    "last": 1280,
+    "frames": 160,
+    "sha256": "34adf447682b331f0c9f09087702954e952989a80f340ba481af836b7a71821b"
+  },
+  {
+    "path": "incoming/worker18/1281-1424.mp4",
+    "first": 1281,
+    "last": 1424,
+    "frames": 144,
+    "sha256": "f79451c8b080ae46be7acaf9602b81182e603e7e78888ec411cc4851e2d58aca"
+  },
+  {
+    "path": "video/1425-1440.mp4",
+    "first": 1425,
+    "last": 1440,
+    "frames": 16,
+    "sha256": "4822492e53c88dba78872f6b9e48fe1f1711a12a4059aa8c9523c9c7dac76f9a"
+  }
+]

@@ -25,3 +25,12 @@ components/residents/study.blend
 components/residents/library/
 components/shops/*.blend
 components/flats/*.blend
+rebuild/uhd/frames/
+rebuild/uhd/video/
+rebuild/uhd/incoming/
+rebuild/uhd/segments.ffconcat
+rebuild/uhd/joins-*.jpg
+rebuild/uhd/timeline-*.jpg
+rebuild/motion/motion/
+rebuild/motion/motion-rebake.blend
+rebuild/motion/anim/study.blend
