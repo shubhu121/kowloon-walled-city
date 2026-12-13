@@ -1,0 +1,65 @@
+[
+  {
+    "path": "take/video/0001-0270.mp4",
+    "first": 1,
+    "last": 270,
+    "frames": 270,
+    "sha256": "3cf4775086d68069fe3740eb7e0be9c9bd9af7ebff5bda7047e3d60ffc31db07"
+  },
+  {
+    "path": "incoming/worker1/0271-0424.mp4",
+    "first": 271,
+    "last": 424,
+    "frames": 154,
+    "sha256": "1faece4c3bc5dbd49bc33e6ff33da1ee8d5f6b1d020400d0154584a376603e55"
+  },
+  {
+    "path": "incoming/worker14/0425-0568.mp4",
+    "first": 425,
+    "last": 568,
+    "frames": 144,
+    "sha256": "6f7d1a444044d841f9852ce6b2d9838138f7bb6b8e63d41c51856ae5a5335dfa"
+  },
+  {
+    "path": "incoming/worker15/0569-0701.mp4",
+    "first": 569,
+    "last": 701,
+    "frames": 133,
+    "sha256": "99b51e787eec834a5311a832c4761fc5a6195e464ecbd72f93e4bf036ed08897"
+  },
+  {
+    "path": "take/video/0702-0716.mp4",
+    "first": 702,
+    "last": 716,
+    "frames": 15,
+    "sha256": "33de1747e0271c743d87aa969e84b3e1ffea3cd2bf72ae43dfe5e773372e2d13"
+  },
+  {
+    "path": "incoming/worker16/0717-0936.mp4",
+    "first": 717,
+    "last": 936,
+    "frames": 220,
+    "sha256": "8ff4839b9cc912dce9448d274e2baf6d19bf1b3d3beb2258329437ca720e16c4"
+  },
+  {
+    "path": "take/video/0937-1176.mp4",
+    "first": 937,
+    "last": 1176,
+    "frames": 240,
+    "sha256": "78913a7b6add2d65f0b7728e8f84f109c14a5dd64a153d51084eea0e8554e1d0"
+  },
+  {
+    "path": "incoming/worker18/1177-1360.mp4",
+    "first": 1177,
+    "last": 1360,
+    "frames": 184,
+    "sha256": "5b41928d25a47f2fa9d8b4b4c064dc10aacfdd0cf1c066297b569b68d7084974"
+  },
+  {
+    "path": "take/video/1361-1440.mp4",
+    "first": 1361,
+    "last": 1440,
+    "frames": 80,
+    "sha256": "aa067362dd015cdc5cfe93868c552e8c9b510eaebb125b91b462e49295ad74de"
+  }
+]

@@ -26,6 +26,8 @@ def encode(directory, first, last):
     if not 1 <= first <= last <= 1440:
         raise ValueError('Use an inclusive interval within 1–1440.')
     root = Path(__file__).resolve().parent
+    if directory.name == 'kowloon-motion-walk':
+        root = root / 'motion'
     video = root / 'video'
     video.mkdir(exist_ok=True)
     name = f'{first:04d}-{last:04d}.mp4'

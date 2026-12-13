@@ -5,7 +5,7 @@ A reconstruction of Kowloon Walled City (九龍城寨), Hong Kong, circa 1989, b
 1. **`kw/`** — the first production: a 60-second 4K montage of thirteen separate perspective sets. It was delivered, then failed review.
 2. **`rebuild/`** — the replacement: one physically connected scene, one continuous 51.3 m camera walk, real stairs, furnished rooms and rigged residents. Includes a native UHD workprint and a later motion study with a walking customer.
 
-**The 4K render is a workprint, not an approved documentary.** Its people are standing in place. The later [motion study](rebuild/motion/README.md) is a separate Blender project, demonstrated from two stationary viewpoints. Neither version is archive footage.
+**Start with the [corrected motion walk in 4K](rebuild/delivery/kowloon-motion-walk-4k.mp4).** This one-minute Cycles workprint includes the walking customer, revised gestures, moving clothes, foliage and fans. The market pass is visible around 43–46 seconds. The original standing-resident version and the [stationary-camera test](rebuild/motion/README.md) remain available for comparison. None is archive footage or an approved documentary. Use Git LFS when cloning.
 
 ## Read this first
 
@@ -17,7 +17,8 @@ A reconstruction of Kowloon Walled City (九龍城寨), Hong Kong, circa 1989, b
 
 | File | What it is |
 | --- | --- |
-| `rebuild/delivery/kowloon-south-walk-4k.mp4` | Connected walk, 60 s, 24 fps, 3840 × 2160, stereo. Native Cycles frames from `kowloon-south-walk.blend`, not an upscale. |
+| `rebuild/delivery/kowloon-motion-walk-4k.mp4` | Latest connected walk. 60 s, 24 fps, 3840 × 2160, stereo. All 1,440 frames rendered at native resolution. |
+| `rebuild/delivery/kowloon-south-walk-4k.mp4` | Previous standing-resident workprint from `kowloon-south-walk.blend`. |
 | `rebuild/delivery/kowloon-motion-study.mp4` | Later locked-camera rooftop and market tests at 24 fps. Not in the UHD workprint. |
 | `rebuild/delivery/kowloon-south-walk-preview.mp4` | Earlier connected walk, 60 s, 24 fps, 448 × 252, silent. A diagnostic motion test, not a release master. |
 | `kw/output/kowloon-walled-city-4k.mp4` | The first film, 60 s, 3840 × 2160, 24 fps, with stereo sound. Reviewed and failed; kept for comparison only. |
@@ -27,6 +28,7 @@ A reconstruction of Kowloon Walled City (九龍城寨), Hong Kong, circa 1989, b
 
 | File | Contents |
 | --- | --- |
+| `rebuild/delivery/kowloon-motion-walk.blend` | Exact scene for the new UHD walk. The customer starts 30 frames earlier than in the study; the step timing and camera path are preserved. |
 | `rebuild/delivery/kowloon-south-walk.blend` | Working scene for the walk: 1,392 objects, 3.3 M faces, one 22.5 mm camera, 32 practical lights, five rigged residents, two furnished flats, four shop interiors, 329-tenement context district. Textures packed. |
 | `rebuild/delivery/kowloon-motion-study.blend` | Same camera path with a seven-step departure, reshaped clothing, revised gestures, moving fans, and foliage. |
 | `rebuild/world/joined.blend` | The integrated build the motion test was rendered from, before the final side-stair, material and camera changes. |
@@ -59,7 +61,7 @@ Footprint, lane traces and courtyard placement follow Suenn Ho's 1991 route map 
 
 The model is an interpretation, not a survey. Parcel subdivisions, storeys, shopfronts, roof details, most interiors, the residents and the itinerary are inferred or invented. All characters are fictional. The rebuilt walk starts on a lower roof instead of descending from a high-rise, keeps a wider-than-historical market aisle, and leaves most off-route flats unfinished. One open-to-sky gap remains at the cross lane.
 
-**Review status.** The illustrated audit is a dated record of the first two rounds (12 original and 12 rebuilt diagnostic intervals). Its “no 4K release” verdict predates the UHD workprint. The subsequent [UHD review](rebuild/uhd/review.md) is separate. No uninterrupted human viewing at full speed or 9/10 sign-off has been established.
+**Review status.** The illustrated audit is a dated record of the first two rounds (12 original and 12 rebuilt diagnostic intervals). Its “no 4K release” verdict predates both UHD workprints. See the [standing-resident review](rebuild/uhd/review.md) and [motion review](rebuild/uhd/motion/review.md). No uninterrupted human viewing at full speed or 9/10 sign-off has been established.
 
 ## Credits
 

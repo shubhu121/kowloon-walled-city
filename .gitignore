@@ -34,3 +34,9 @@ rebuild/uhd/timeline-*.jpg
 rebuild/motion/motion/
 rebuild/motion/motion-rebake.blend
 rebuild/motion/anim/study.blend
+rebuild/uhd/motion/video/
+rebuild/uhd/motion/incoming/
+rebuild/uhd/motion/segments.ffconcat
+rebuild/uhd/motion/joins-*.jpg
+rebuild/uhd/motion/timeline-*.jpg
+rebuild/delivery/kowloon-motion-walk-1080p.mp4

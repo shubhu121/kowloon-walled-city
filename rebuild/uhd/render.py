@@ -28,7 +28,12 @@ frames.mkdir(exist_ok=True, parents=True)
 bpy.ops.wm.open_mainfile(filepath=str(source))
 s = bpy.context.scene
 s.render.engine = 'CYCLES'
-s.cycles.samples = 8
+motion = source.stem == 'kowloon-motion-walk'
+s.cycles.samples = 10 if motion else 8
+if motion:
+    s.cycles.use_auto_tile = False
+    s.cycles.use_animated_seed = False
+    s.render.image_settings.compression = 15
 s.cycles.use_denoising = True
 s.cycles.use_adaptive_sampling = False
 s.cycles.denoising_prefilter = 'ACCURATE'
@@ -42,14 +47,34 @@ s.render.image_settings.file_format = 'PNG'
 s.render.image_settings.color_mode = 'RGB'
 s.render.image_settings.color_depth = '16'
 
+def extend_shutter(frame):
+    direction = -1 if frame == 1 else 1
+    for curve in s.camera.animation_data.action.fcurves:
+        value = curve.evaluate(frame)
+        delta = curve.evaluate(frame - direction) - curve.evaluate(frame - 2 * direction)
+        for t in (-.26, 0., .26):
+            key = curve.keyframe_points.insert(frame + direction * t, value + delta * t)
+            key.interpolation = 'LINEAR'
+        curve.update()
+
+
 for n in range(start, end + 1):
     path = frames / f'{n:04}.png'
     if complete(path):
         continue
+    boundary = motion and n in (1, 1440)
+    if boundary:
+        original = s.camera.animation_data.action
+        s.camera.animation_data.action = original.copy()
+        extend_shutter(n)
     tmp = frames / f'.render-{n:04}-{os.getpid()}.png'
     s.frame_set(n)
     s.render.filepath = str(tmp)
     bpy.ops.render.render(write_still=True)
+    if boundary:
+        temporary = s.camera.animation_data.action
+        s.camera.animation_data.action = original
+        bpy.data.actions.remove(temporary)
     if not complete(tmp):
         raise RuntimeError(f'Incomplete output: {tmp}')
     tmp.replace(path)

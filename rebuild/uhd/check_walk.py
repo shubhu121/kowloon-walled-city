@@ -1,9 +1,12 @@
-import json,time,subprocess as sp,os
+import json,time,subprocess as sp,os,sys
 from pathlib import Path
 import cv2 as cv,numpy as np
 cv.setNumThreads(2)
 os.chdir(Path(__file__).resolve().parent)
 fn='../delivery/kowloon-south-walk-4k.mp4'
+if '--motion' in sys.argv:
+    os.chdir('motion')
+    fn='../../delivery/kowloon-motion-walk-4k.mp4'
 joinpoints=[x['first']-1 for x in json.load(open('parts.json'))][1:]
 args=['ffprobe','-v','error','-select_streams','v:0','-show_entries','packet=pts_time','-of','json',fn]
 times=np.sort(np.array([float(v['pts_time']) for v in json.loads(sp.check_output(args))['packets']]))
@@ -38,6 +41,6 @@ assert np.min(q[:,5])>4.
 for start in [0,480,960]:
     panel=np.vstack([np.hstack([cv.resize(frames[start+i*120+10+j*28],(400,225),interpolation=cv.INTER_AREA) for j in range(4)]) for i in range(4)])
     cv.imwrite(f'timeline-{start}.jpg',panel,[cv.IMWRITE_JPEG_QUALITY,92])
-for k in [0,7]:
+for k in range(0,len(joinpoints),7):
     panel=np.vstack([np.hstack([cv.resize(frames[j+h],(352,198),interpolation=cv.INTER_AREA) for h in [-2,-1,0,1]]) for j in joinpoints[k:k+7]])
     cv.imwrite(f'joins-{k}.jpg',panel,[cv.IMWRITE_JPEG_QUALITY,92])
