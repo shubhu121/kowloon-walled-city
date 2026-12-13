@@ -1,5 +1,7 @@
 # Kowloon Walled City — reconstruction, walk and audit
 
+Powered by [capy.ai](https://capy.ai) · Made with 6.3 Astra
+
 A reconstruction of Kowloon Walled City (九龍城寨), Hong Kong, circa 1989, built in Blender 4.3. This repository contains two things:
 
 1. **`kw/`** — the first production: a 60-second 4K montage of thirteen separate perspective sets. It was delivered, then failed review.
